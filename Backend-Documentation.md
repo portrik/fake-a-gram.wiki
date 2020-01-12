@@ -1,7 +1,7 @@
 Server side is responsible for holding the session, communication with the database and rendering all of the dynamic data. It is divided into three major parts:
-* db_communication.php
-* User inaccessible PHP files
-* User accessible PHP files
+* [db_communication.php](https://github.com/tehSIRius/fake-a-gram/wiki/Backend-Documentation#db_communicationphp)
+* [User Inaccessible PHP files](https://github.com/tehSIRius/fake-a-gram/wiki/Backend-Documentation#user-inaccessible-php-files)
+* [User Accessible PHP Files](https://github.com/tehSIRius/fake-a-gram/wiki/Backend-Documentation#user-accessible-php-files)
 
 ## db_communication.php
 
