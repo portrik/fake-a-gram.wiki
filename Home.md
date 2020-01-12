@@ -17,3 +17,6 @@
     1. [userValidation.js](https://github.com/tehSIRius/fake-a-gram/wiki/Frontend-Documentation#uservalidationjs)
     1. [mainPage.js](https://github.com/tehSIRius/fake-a-gram/wiki/Frontend-Documentation#mainpagejs)
     1. [settingsPage.js](https://github.com/tehSIRius/fake-a-gram/wiki/Frontend-Documentation#settingspagejs)
+1. [HTML and CSS Documentation](https://github.com/tehSIRius/fake-a-gram/wiki/HTML-and-CSS-Documentation)
+    1. [HTML](https://github.com/tehSIRius/fake-a-gram/wiki/HTML-and-CSS-Documentation#html)
+    1. [CSS](https://github.com/tehSIRius/fake-a-gram/wiki/HTML-and-CSS-Documentation#css)
