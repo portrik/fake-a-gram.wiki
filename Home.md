@@ -20,3 +20,4 @@
 1. [HTML and CSS Documentation](https://github.com/tehSIRius/fake-a-gram/wiki/HTML-and-CSS-Documentation)
     1. [HTML](https://github.com/tehSIRius/fake-a-gram/wiki/HTML-and-CSS-Documentation#html)
     1. [CSS](https://github.com/tehSIRius/fake-a-gram/wiki/HTML-and-CSS-Documentation#css)
+1. [Database](https://github.com/tehSIRius/fake-a-gram/wiki/Database)
