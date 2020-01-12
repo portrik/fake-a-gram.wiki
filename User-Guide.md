@@ -29,6 +29,6 @@ After successfully providing this information, you will be redirected to the Log
 You can access the Login page either by clicking on the link in the navigation bar or by filling out the registration form.
 
 ### Fill out the Login Form
-You will be asked to provide your username and password, both of which you set during registration. reCaptcha is also required to confirm you are not a bot.
+You will be asked to provide your username and password, both of which you set during registration. reCaptcha is also required to confirm you are not a bot. After providing valid combination of username and password, you will be redirected back to the main page.
 
 ![Login Form](https://raw.githubusercontent.com/tehSIRius/fake-a-gram/master/wiki_assets/Login.png)
