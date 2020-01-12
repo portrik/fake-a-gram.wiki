@@ -1,4 +1,3 @@
-# Fake-a-gram User Guide
 ## Contents
 1. [Registration](https://github.com/tehSIRius/fake-a-gram/wiki/_new#registration)
     1. [Access the Registration Page](https://github.com/tehSIRius/fake-a-gram/wiki/_new#access-the-registration-page)
