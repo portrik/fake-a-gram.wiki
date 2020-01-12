@@ -9,8 +9,7 @@
     1. [Main Page](https://github.com/tehSIRius/fake-a-gram/wiki/user-guide#main-page)
     1. [Settings](https://github.com/tehSIRius/fake-a-gram/wiki/user-guide#settings)
     1. [Add Post](https://github.com/tehSIRius/fake-a-gram/wiki/user-guide#add-post)
-1. Technical Documentation
-    1.
-        1. [db_communication.php](https://github.com/tehSIRius/fake-a-gram/wiki/Backend-Documentation#db_communicationphp)
-        1. [User Inaccessible PHP files](https://github.com/tehSIRius/fake-a-gram/wiki/Backend-Documentation#user-inaccessible-php-files)
-        1. [User Accessible PHP Files](https://github.com/tehSIRius/fake-a-gram/wiki/Backend-Documentation#user-accessible-php-files)
+1. [Backend Documentation](https://github.com/tehSIRius/fake-a-gram/wiki/Backend-Documentation)
+    1. [db_communication.php](https://github.com/tehSIRius/fake-a-gram/wiki/Backend-Documentation#db_communicationphp)
+    1. [User Inaccessible PHP files](https://github.com/tehSIRius/fake-a-gram/wiki/Backend-Documentation#user-inaccessible-php-files)
+    1. [User Accessible PHP Files](https://github.com/tehSIRius/fake-a-gram/wiki/Backend-Documentation#user-accessible-php-files)
