@@ -1,14 +1,14 @@
 ## Contents
-1. [Registration](https://github.com/tehSIRius/fake-a-gram/wiki/_new#registration)
-    1. [Access the Registration Page](https://github.com/tehSIRius/fake-a-gram/wiki/_new#access-the-registration-page)
-    1. [Fill Out the Registration Form](https://github.com/tehSIRius/fake-a-gram/wiki/_new#fill-out-the-registration-form)
-1. [Login](https://github.com/tehSIRius/fake-a-gram/wiki/_new#login)
-    1. [Access the Login Page](https://github.com/tehSIRius/fake-a-gram/wiki/_new#access-the-login-page)
-    1. [Fill Out the Login Form](https://github.com/tehSIRius/fake-a-gram/wiki/_new#fill-out-the-login-form)
-1. [Main Page](https://github.com/tehSIRius/fake-a-gram/wiki/_new#main-page)
-    1. [Navigation Bar](https://github.com/tehSIRius/fake-a-gram/wiki/_new#navigation-bar)
-    1. [Posts](https://github.com/tehSIRius/fake-a-gram/wiki/_new#posts)
-    1. [Footer](https://github.com/tehSIRius/fake-a-gram/wiki/_new#footer)
+1. [Registration](https://github.com/tehSIRius/fake-a-gram/wiki/user-guide#registration)
+    1. [Access the Registration Page](https://github.com/tehSIRius/fake-a-gram/wiki/user-guide#access-the-registration-page)
+    1. [Fill Out the Registration Form](https://github.com/tehSIRius/fake-a-gram/wiki/user-guide#fill-out-the-registration-form)
+1. [Login](https://github.com/tehSIRius/fake-a-gram/wiki/user-guide#login)
+    1. [Access the Login Page](https://github.com/tehSIRius/fake-a-gram/wiki/user-guide#access-the-login-page)
+    1. [Fill Out the Login Form](https://github.com/tehSIRius/fake-a-gram/wiki/user-guide#fill-out-the-login-form)
+1. [Main Page](https://github.com/tehSIRius/fake-a-gram/wiki/user-guide#main-page)
+    1. [Navigation Bar](https://github.com/tehSIRius/fake-a-gram/wiki/user-guide#navigation-bar)
+    1. [Posts](https://github.com/tehSIRius/fake-a-gram/wiki/user-guide#posts)
+    1. [Footer](https://github.com/tehSIRius/fake-a-gram/wiki/user-guide#footer)
 
 ## Registration
 ### Access the Registration Page
