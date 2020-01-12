@@ -13,3 +13,7 @@
     1. [db_communication.php](https://github.com/tehSIRius/fake-a-gram/wiki/Backend-Documentation#db_communicationphp)
     1. [User Inaccessible PHP files](https://github.com/tehSIRius/fake-a-gram/wiki/Backend-Documentation#user-inaccessible-php-files)
     1. [User Accessible PHP Files](https://github.com/tehSIRius/fake-a-gram/wiki/Backend-Documentation#user-accessible-php-files)
+1. [Frontend Documentation](https://github.com/tehSIRius/fake-a-gram/wiki/Frontend-Documentation)
+    1. [userValidation.js](https://github.com/tehSIRius/fake-a-gram/wiki/Frontend-Documentation#uservalidationjs)
+    1. [mainPage.js](https://github.com/tehSIRius/fake-a-gram/wiki/Frontend-Documentation#mainpagejs)
+    1. [settingsPage.js](https://github.com/tehSIRius/fake-a-gram/wiki/Frontend-Documentation#settingspagejs)
