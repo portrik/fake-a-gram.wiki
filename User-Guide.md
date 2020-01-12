@@ -5,6 +5,10 @@
 1. [Login](https://github.com/tehSIRius/fake-a-gram/wiki/_new#login)
     1. [Access the Login Page](https://github.com/tehSIRius/fake-a-gram/wiki/_new#access-the-login-page)
     1. [Fill Out the Login Form](https://github.com/tehSIRius/fake-a-gram/wiki/_new#fill-out-the-login-form)
+1. [Main Page](https://github.com/tehSIRius/fake-a-gram/wiki/_new#main-page)
+    1. [Navigation Bar](https://github.com/tehSIRius/fake-a-gram/wiki/_new#navigation-bar)
+    1. [Posts](https://github.com/tehSIRius/fake-a-gram/wiki/_new#posts)
+    1. [Footer](https://github.com/tehSIRius/fake-a-gram/wiki/_new#footer)
 
 ## Registration
 ### Access the Registration Page
@@ -31,3 +35,25 @@ You can access the Login page either by clicking on the link in the navigation b
 You will be asked to provide your username and password, both of which you set during registration. reCaptcha is also required to confirm you are not a bot. After providing valid combination of username and password, you will be redirected back to the main page.
 
 ![Login Form](https://raw.githubusercontent.com/tehSIRius/fake-a-gram/master/wiki_assets/Login.png)
+
+## Main Page
+### Navigation Bar
+Navigation bar on the Main page serves as the hub of the webpage. You can access the Settings, Register and Login pages if not logged in, and Settings, Add Post and Logout if you are currently logged in. You can access any of these pages by clicking on their respective links.
+
+![Fake-a-gram Index Page Not Logged In](https://raw.githubusercontent.com/tehSIRius/fake-a-gram/master/wiki_assets/Not-Logged-in.png)
+
+![https://raw.githubusercontent.com/tehSIRius/fake-a-gram/master/wiki_assets/Logged-In.png](Fake-a-gram Index Logged In)
+
+### Posts
+The Main page mainly hosts the user generated posts. You can see their number of likes and all of their comments, unless you disable them in the Settings page. If you are logged in, you can also Like/Unlike posts and add your own comments. Comments cannot be empty or longer than 255 characters.
+
+![Comments and Likes](https://raw.githubusercontent.com/tehSIRius/fake-a-gram/master/wiki_assets/LikesAndComments.png)
+
+You can also enlarge posts by clicking on the picture. This will open an overlay with the picture in maximal resolution. Clicking on the overlay will close it.
+
+![Overlay](https://raw.githubusercontent.com/tehSIRius/fake-a-gram/master/wiki_assets/Overlay.png)
+
+### Footer
+Footer can be found at the bottom of the page. It hosts a list of pages with posts, that did not fit into the current page. You can access these pages by clicking on these links. Your current page is indicated by the red underline.
+
+![Pagination](https://raw.githubusercontent.com/tehSIRius/fake-a-gram/master/wiki_assets/Pagination.png)
