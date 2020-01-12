@@ -1,8 +1,8 @@
 Client side code is responsible for data validation, communication with backend through AJAX requests and enhancing user experience. Only JavaScript code present in HTML files are init methods, which are called at the end of the document. This code is divided into three files:
 
-1. userValidation.js
-1. mainPage.js
-1. settingsPage.js
+1. [userValidation.js](https://github.com/tehSIRius/fake-a-gram/wiki/Frontend-Documentation#uservalidationjs)
+1. [mainPage.js](https://github.com/tehSIRius/fake-a-gram/wiki/Frontend-Documentation#mainpagejs)
+1. [settingsPage.js](https://github.com/tehSIRius/fake-a-gram/wiki/Frontend-Documentation#settingspagejs)
 
 ## userValidation.js
 
