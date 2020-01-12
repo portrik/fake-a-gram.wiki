@@ -11,6 +11,8 @@ Communication with server is realised through PDO. This ensures that no potentia
 
 All of the backend data checks are also present in this file. Each function using dynamic data and interacting with the database checks all of the inputs, if they are valid. 
 
+**Noteworthy** is the inclusion of reCaptcha check for login and register requests. This functionality is unfortunately JavaScript dependent and users will not be able to log in or register if they have JavaScript execution disabled.
+
 ## User Unaccessible PHP Files
 
 These files are logout.php, validation.php and interaction.php. If a GET (except for logout.php) or invalid POST requests are sent to these files, they are automatically redirected to the index page.
