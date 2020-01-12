@@ -9,6 +9,8 @@
     1. [Navigation Bar](https://github.com/tehSIRius/fake-a-gram/wiki/user-guide#navigation-bar)
     1. [Posts](https://github.com/tehSIRius/fake-a-gram/wiki/user-guide#posts)
     1. [Footer](https://github.com/tehSIRius/fake-a-gram/wiki/user-guide#footer)
+1. [Settings](https://github.com/tehSIRius/fake-a-gram/wiki/user-guide#settings)
+1. [Add Post](https://github.com/tehSIRius/fake-a-gram/wiki/user-guide#add-post)
 
 ## Registration
 ### Access the Registration Page
@@ -57,3 +59,19 @@ You can also enlarge posts by clicking on the picture. This will open an overlay
 Footer can be found at the bottom of the page. It hosts a list of pages with posts, that did not fit into the current page. You can access these pages by clicking on these links. Your current page is indicated by the red underline.
 
 ![Pagination](https://raw.githubusercontent.com/tehSIRius/fake-a-gram/master/wiki_assets/Pagination.png)
+
+## Settings 
+Settings page can be used to change the accent colour, colour of text in elements with the accent colour and you can hide comments of posts here. To change the accent colour, click on the input element. This will open your systems colour picker through which you will change the accent colour. Both the accent colour and text colour are changed in real time to give you a preview. But you have to click on the Save Settings button to make these changes permanent.
+
+Reset button will revert your settings to their default state.
+
+![Settings Page](https://raw.githubusercontent.com/tehSIRius/fake-a-gram/master/wiki_assets/Settings.png)
+
+## Add Post
+To add a post, navigate to the Add Post page. You have to be logged in to access it. 
+
+Here, you will be asked to provide a title and an image URL. The title cannot be empty and has to be shorter then 255 characters. The image URL has to be a direct link to an image from imgur.
+
+To obtain a direct link, navigate to imgur and choose your image. Then right-click on the image and choose Copy Image Address. This will give you a valid URL. Only .jpg and .png images are accepted.
+
+![Add Post](https://raw.githubusercontent.com/tehSIRius/fake-a-gram/master/wiki_assets/AddPost.png)
